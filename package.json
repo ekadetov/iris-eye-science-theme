@@ -1,0 +1,51 @@
+{
+  "name": "iris-eye-science-theme",
+  "displayName": "Iris — Eye Science Theme",
+  "description": "A VSCode theme engineered from ophthalmology research. Reduces eye strain, calibrates contrast for human photoreceptors, and suppresses blue light. Science for your sight.",
+  "version": "1.0.0",
+  "publisher": "ekadet",
+  "author": {
+    "name": "ekadet"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "license": "MIT",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#1E2227",
+    "theme": "dark"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "eye strain",
+    "blue light",
+    "eye care",
+    "warm",
+    "low contrast",
+    "ophthalmology",
+    "retina",
+    "science"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ekadetov/iris-eye-science-theme"
+  },
+  "bugs": {
+    "url": "https://github.com/ekadetov/iris-eye-science-theme/issues"
+  },
+  "homepage": "https://github.com/ekadetov/iris-eye-science-theme#readme",
+  "contributes": {
+    "themes": [
+      {
+        "label": "Iris — Eye Science",
+        "uiTheme": "vs-dark",
+        "path": "./themes/iris-color-theme.json"
+      }
+    ]
+  }
+}
